@@ -2,6 +2,7 @@
 #include "kernel_test.h"
 #include <objects/objects.h>
 
+#include <algorithm>
 #include <atomic>
 #include <string>
 #include <vector>

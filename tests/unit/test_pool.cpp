@@ -2,6 +2,7 @@
 #include "kernel_test.h"
 #include <memory/memory.h>
 
+#include <algorithm>
 #include <map>
 #include <random>
 #include <vector>
